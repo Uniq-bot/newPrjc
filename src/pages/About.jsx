@@ -84,7 +84,7 @@ useEffect(() => {
           scrollTrigger: {
             trigger: additionalRef.current,
             start: "top 60%",
-            toggleActions: "play none none none",
+            // toggleActions: "play none none none",
             scrub: true,
           },
         }
