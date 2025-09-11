@@ -3,6 +3,8 @@ import she from "../../assets/she.png";
 import gsap from "gsap";
 const Image = () => {
   const dotsRef=useRef([])
+
+
     useEffect(() => {
     // Animate each dot
     gsap.to(dotsRef.current, {
@@ -25,9 +27,9 @@ const Image = () => {
       <span ref={(el) => (dotsRef.current[1] = el)} className="opacity-0">.</span>
       <span ref={(el) => (dotsRef.current[2] = el)} className="opacity-0">.</span></h1>
       </div>
-      <div className="w-[50%] h-95 flex relative ">
+      <div  className="w-[50%]   h-95 flex relative ">
         <img
-          className="grayscale object-cover w-full h-full hover:grayscale-0 transition-all absolute bottom-[15.45vh] "
+          className="grayscale object-cover w-full h-full hover:grayscale-0  transition-all absolute bottom-[15.45vh] "
           src={she}
           alt=""
         />

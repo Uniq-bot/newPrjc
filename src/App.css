@@ -1,0 +1,8 @@
+.name:hover .arrow{
+rotate: 0;
+}
+span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

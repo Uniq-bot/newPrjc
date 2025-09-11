@@ -5,10 +5,13 @@ import About from '../pages/About'
 import Contact from '../pages/Contact'
 import Navbar from '../common/Navbar'
 import Services from '../pages/Services'
+import Curtain from '../common/Curtain'
 
 const Routing = () => {
   return (
+  <>
     <BrowserRouter>
+    <Curtain/>
       <Navbar />
       <Routes>
         <Route path='/' element={<Home/>}/>
@@ -16,7 +19,7 @@ const Routing = () => {
         <Route path='/services' element={<Services />}/>
         <Route path='/contact' element={<Contact />}/>
       </Routes>
-    </BrowserRouter>
+    </BrowserRouter></>
   )
 }
 

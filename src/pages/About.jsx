@@ -3,12 +3,14 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import she from "../assets/she.png";
 import AdditionalContent from "../components/About/AdditionalContent";
+import LifeStyle from "../components/About/LifeStyle";
+import { useNavigate } from "react-router-dom";
 gsap.registerPlugin(ScrollTrigger);
 
 const About = () => {
   const aboutRef = useRef(null);
   const forMeRef = useRef(null);
-
+const navigate=useNavigate()
 
 
   // Animate "About Me" letters
@@ -27,9 +29,11 @@ const About = () => {
       {
         y: 0,
         opacity: 1,
+        delay:0.5,
         duration: 0.8,
         ease: "power4.out",
         stagger: 0.05,
+       
       }
     );
   }, []);
@@ -106,11 +110,12 @@ const About = () => {
       </div>
 
       {/* Additional Content Section */}
-      <AdditionalContent  />
-      <div className="w-full h-screen bg-black border-t-2 border-gray-500 text-white flex justify-center items-center font-[font4] text-2xl">
-        
-
+      <AdditionalContent   />
+      <LifeStyle />
+      <div className="w-full h-100 bg-white flex items-center justify-center">
+              <h1 onClick={()=>navigate('/contact')} className="font-[font3] text-[30vh] hover:border-b-10 border-amber-200 leading-none transition-all">Lets Connect</h1>
       </div>
+    
     </div>
   );
 };

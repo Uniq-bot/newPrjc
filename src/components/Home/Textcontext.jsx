@@ -29,7 +29,7 @@ const Textcontext = () => {
     gsap.fromTo(
       element.querySelectorAll("span"),
       {
-        y: "100%",
+        y: "-100%",
         opacity: 0,
       },
       {
@@ -37,7 +37,10 @@ const Textcontext = () => {
         opacity: 1,
         duration: 0.8,
         ease: "power4.out",
-        stagger: 0.05, // 🔑 delay each letter
+        stagger: {
+          each: 0.05,
+          from: "center",
+        }, 
       }
     );
   }, []);
